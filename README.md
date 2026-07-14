@@ -1,0 +1,2 @@
+# text to speech converter
+Text-to-Speech Converter (Python)  Text-to-Speech (TTS) is an application that converts written text into natural-sounding speech. This Python-based project provides a simple graphical user interface (GUI) where users can enter any text and instantly convert it into audio with a single click. It is especially useful for individuals with reading difficulties, visual impairments, or anyone who prefers listening to text instead of reading.
